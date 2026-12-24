@@ -1,12 +1,4 @@
-  [![LeetCode Stats](https://leetcard.jacoblin.cool/Shitzu?theme=chartreuse&font=Noto%20Sans%20Old%20Persian&ext=heatmap)](https://leetcode.com/Shitzu)
-
-
-<!--
-**Sshitsu/Sshitsu** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...<div align="center">
+<div align="center">
 
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=28&duration=3000&pause=1000&color=7CFC00&center=true&vCenter=true&width=600&lines=Hey%2C+I'm+Roman+%F0%9F%91%8B;Backend+Developer;Java+%7C+Scala+%7C+Functional+Programming;Building+things+and+solving+problems" />
 
@@ -86,11 +78,3 @@ Here are some ideas to get you started:
 ![Profile Views](https://komarev.com/ghpvc/?username=Sshitsu&color=brightgreen&style=flat-square&label=Profile+Views)
 
 </div>
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
